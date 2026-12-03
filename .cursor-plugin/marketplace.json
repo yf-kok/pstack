@@ -1,13 +1,17 @@
 {
   "name": "ai-skills-plugins-pstack",
   "owner": {
-    "name": "ai-skills-plugins"
+    "name": "yf-kok"
+  },
+  "metadata": {
+    "description": "pstack workflows",
+    "pluginRoot": "plugins"
   },
   "plugins": [
     {
       "name": "pstack",
-      "source": ".",
-      "description": "pstack workflows — rigorous agent workflows you can parallelize with confidence"
+      "source": "pstack",
+      "description": "Rigorous agent workflows you can parallelize with confidence"
     }
   ]
 }
